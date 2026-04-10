@@ -3,5 +3,6 @@ djangorestframework==3.15.1
 django-cors-headers==4.3.1
 gunicorn==21.2.0
 python-dotenv==1.0.1
-# Optional: uncomment for PostgreSQL in production
-# psycopg2-binary==2.9.9
+whitenoise>=6.5.0
+Pillow>=9.0.0
+
