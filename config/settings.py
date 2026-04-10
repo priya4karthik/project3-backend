@@ -13,7 +13,11 @@ SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY", "change-me-in-production-use-en
 
 DEBUG = os.environ.get("DEBUG", "True") == "True"
 
-ALLOWED_HOSTS = os.environ.get("ALLOWED_HOSTS", "localhost,127.0.0.1").split(",")
+ALLOWED_HOSTS = [
+    "localhost",
+    "127.0.0.1",
+    "project-3-backend-1--priya4karthik15.replit.app",
+]
 
 INSTALLED_APPS = [
     "django.contrib.admin",
